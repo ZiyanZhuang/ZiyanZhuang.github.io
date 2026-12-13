@@ -351,6 +351,64 @@
             border-left: 3px solid #1772d0;
         }
 
+
+        /* --- 开源贡献列表 --- */
+        .oss-item {
+            margin-bottom: 10px;
+            padding-bottom: 10px;
+            border-bottom: 1px dashed #eee;
+        }
+        .oss-item:last-child {
+            border-bottom: none;
+        }
+        .oss-header {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: baseline;
+            justify-content: space-between;
+            gap: 4px 12px;
+            margin-bottom: 3px;
+        }
+        .oss-header h3 {
+            margin: 0;
+        }
+        .oss-header h3 a {
+            color: #000;
+        }
+        .oss-header h3 a:hover {
+            color: #1772d0;
+        }
+        .oss-meta {
+            display: flex;
+            align-items: baseline;
+            gap: 8px;
+            font-family: 'Oswald', 'Arial Narrow', sans-serif;
+            font-size: 13.5px;
+            font-weight: 400;
+            letter-spacing: 0.03em;
+            font-variant-numeric: tabular-nums;
+            white-space: nowrap;
+        }
+        .oss-star {
+            color: #444;
+        }
+        .oss-sep {
+            color: #bbb;
+            font-weight: 300;
+        }
+        .oss-pr {
+            color: #1772d0;
+        }
+        .oss-pr:hover {
+            color: #f09228;
+        }
+        .oss-desc {
+            margin: 0 0 4px;
+            font-size: 14.5px;
+            color: #444;
+            text-align: left;
+        }
+
         .site-footer {
             text-align: right;
             color: #666;
@@ -382,6 +440,7 @@
     <a href="#publications">PUBLICATIONS</a>
     <a href="#projects">PROJECTS</a>
     <a href="#practice">PRACTICE</a>
+    <a href="#open-source">OPEN SOURCE</a>
 </nav>
 
 <div class="container" id="top">
@@ -722,6 +781,258 @@
 
     <hr>
 
+    <h2 id="open-source">Open-Source Contributions</h2>
+    <p class="gray">40 merged pull requests across 19 external open-source repositories in AI agents, evaluation benchmarks, robotics, and bioinformatics. Sorted by GitHub stars (snapshot: Dec 2026).</p>
+
+    <div class="oss-item">
+        <div class="oss-header">
+            <h3><a href="https://github.com/HKUDS/Game-Anything" target="_blank" rel="noopener">HKUDS/Game-Anything</a></h3>
+            <div class="oss-meta">
+                <span class="oss-star">&#9733; 6,897</span>
+                <span class="oss-sep" aria-hidden="true">|</span>
+                <a class="oss-pr" href="https://github.com/HKUDS/Game-Anything/pulls?q=is%3Apr+is%3Amerged+author%3AZiyanZhuang" target="_blank" rel="noopener">1 PR</a>
+            </div>
+        </div>
+        <p class="oss-desc">Game-Anything: Play Games. Learn Anything — an open-source framework for interactive game-playing and general agent learning.</p>
+        <div class="paper-tldr"><strong>Contribution:</strong> Rejected aliased seeds in fixed-seed arena runs to preserve evaluation reproducibility (<a href="https://github.com/HKUDS/Game-Anything/pull/43" target="_blank" rel="noopener">#43</a>).</div>
+    </div>
+
+    <div class="oss-item">
+        <div class="oss-header">
+            <h3><a href="https://github.com/Open-RUA/uni-robot-agent" target="_blank" rel="noopener">Open-RUA/uni-robot-agent</a></h3>
+            <div class="oss-meta">
+                <span class="oss-star">&#9733; 688</span>
+                <span class="oss-sep" aria-hidden="true">|</span>
+                <a class="oss-pr" href="https://github.com/Open-RUA/uni-robot-agent/pulls?q=is%3Apr+is%3Amerged+author%3AZiyanZhuang" target="_blank" rel="noopener">2 PRs</a>
+            </div>
+        </div>
+        <p class="oss-desc">A Unified Robot-Use Agent (RUA) harness across simulation and real-world environments.</p>
+        <div class="paper-tldr"><strong>Contribution:</strong> Fixed UTF-8 decoding for run metadata and archived monitor snapshots (<a href="https://github.com/Open-RUA/uni-robot-agent/pull/56" target="_blank" rel="noopener">#56</a>, <a href="https://github.com/Open-RUA/uni-robot-agent/pull/57" target="_blank" rel="noopener">#57</a>).</div>
+    </div>
+
+    <div class="oss-item">
+        <div class="oss-header">
+            <h3><a href="https://github.com/allenai/vla-evaluation-harness" target="_blank" rel="noopener">allenai/vla-evaluation-harness</a></h3>
+            <div class="oss-meta">
+                <span class="oss-star">&#9733; 688</span>
+                <span class="oss-sep" aria-hidden="true">|</span>
+                <a class="oss-pr" href="https://github.com/allenai/vla-evaluation-harness/pulls?q=is%3Apr+is%3Amerged+author%3AZiyanZhuang" target="_blank" rel="noopener">1 PR</a>
+            </div>
+        </div>
+        <p class="oss-desc">AllenAI's unified framework to evaluate any Vision-Language-Action (VLA) model on any robot simulation benchmark.</p>
+        <div class="paper-tldr"><strong>Contribution:</strong> Enforced UTF-8 encoding when reading and writing leaderboard files (<a href="https://github.com/allenai/vla-evaluation-harness/pull/244" target="_blank" rel="noopener">#244</a>).</div>
+    </div>
+
+    <div class="oss-item">
+        <div class="oss-header">
+            <h3><a href="https://github.com/Hebbian-Robotics/hflow" target="_blank" rel="noopener">Hebbian-Robotics/hflow</a></h3>
+            <div class="oss-meta">
+                <span class="oss-star">&#9733; 317</span>
+                <span class="oss-sep" aria-hidden="true">|</span>
+                <a class="oss-pr" href="https://github.com/Hebbian-Robotics/hflow/pulls?q=is%3Apr+is%3Amerged+author%3AZiyanZhuang" target="_blank" rel="noopener">1 PR</a>
+            </div>
+        </div>
+        <p class="oss-desc">SDK for robotics teams to verify the quality of data used for AI model training.</p>
+        <div class="paper-tldr"><strong>Contribution:</strong> Fixed frozen action run validation when trajectories contain infinite sample values (<a href="https://github.com/Hebbian-Robotics/hflow/pull/838" target="_blank" rel="noopener">#838</a>).</div>
+    </div>
+
+    <div class="oss-item">
+        <div class="oss-header">
+            <h3><a href="https://github.com/EvolvingLMMs-Lab/the-harness" target="_blank" rel="noopener">EvolvingLMMs-Lab/the-harness</a></h3>
+            <div class="oss-meta">
+                <span class="oss-star">&#9733; 216</span>
+                <span class="oss-sep" aria-hidden="true">|</span>
+                <a class="oss-pr" href="https://github.com/EvolvingLMMs-Lab/the-harness/pulls?q=is%3Apr+is%3Amerged+author%3AZiyanZhuang" target="_blank" rel="noopener">17 PRs (Core #3)</a>
+            </div>
+        </div>
+        <p class="oss-desc">An autonomous agent runtime and harness that lives and grows with the user.</p>
+        <div class="paper-tldr"><strong>Contribution:</strong> Core contributor (<strong>#3</strong>, 17 merged PRs) — hardened agent sandbox security, permission isolation, read-only shell classification, SSH/git option-injection defenses, stored SVG XSS &amp; CSP protection, SSE streaming, and runtime reliability (<a href="https://github.com/EvolvingLMMs-Lab/the-harness/pulls?q=is%3Apr+is%3Amerged+author%3AZiyanZhuang" target="_blank" rel="noopener">#546–#563</a>).</div>
+    </div>
+
+    <div class="oss-item">
+        <div class="oss-header">
+            <h3><a href="https://github.com/open-compass/AgentCompass" target="_blank" rel="noopener">open-compass/AgentCompass</a></h3>
+            <div class="oss-meta">
+                <span class="oss-star">&#9733; 214</span>
+                <span class="oss-sep" aria-hidden="true">|</span>
+                <a class="oss-pr" href="https://github.com/open-compass/AgentCompass/pulls?q=is%3Apr+is%3Amerged+author%3AZiyanZhuang" target="_blank" rel="noopener">1 PR</a>
+            </div>
+        </div>
+        <p class="oss-desc">[EMNLP 2026] Extensible open-source evaluation infrastructure for systematically assessing LLM/VLM agent capabilities.</p>
+        <div class="paper-tldr"><strong>Contribution:</strong> Rejected missing finalized attempts in evaluation summaries to prevent silent aggregation bugs (<a href="https://github.com/open-compass/AgentCompass/pull/506" target="_blank" rel="noopener">#506</a>).</div>
+    </div>
+
+    <div class="oss-item">
+        <div class="oss-header">
+            <h3><a href="https://github.com/EuroEval/EuroEval" target="_blank" rel="noopener">EuroEval/EuroEval</a></h3>
+            <div class="oss-meta">
+                <span class="oss-star">&#9733; 206</span>
+                <span class="oss-sep" aria-hidden="true">|</span>
+                <a class="oss-pr" href="https://github.com/EuroEval/EuroEval/pulls?q=is%3Apr+is%3Amerged+author%3AZiyanZhuang" target="_blank" rel="noopener">1 PR</a>
+            </div>
+        </div>
+        <p class="oss-desc">The robust European language model benchmark suite.</p>
+        <div class="paper-tldr"><strong>Contribution:</strong> Guarded leaderboard raw result ingestion against non-list JSON structures (<a href="https://github.com/EuroEval/EuroEval/pull/2405" target="_blank" rel="noopener">#2405</a>).</div>
+    </div>
+
+    <div class="oss-item">
+        <div class="oss-header">
+            <h3><a href="https://github.com/RoboMME/robomme_benchmark" target="_blank" rel="noopener">RoboMME/robomme_benchmark</a></h3>
+            <div class="oss-meta">
+                <span class="oss-star">&#9733; 205</span>
+                <span class="oss-sep" aria-hidden="true">|</span>
+                <a class="oss-pr" href="https://github.com/RoboMME/robomme_benchmark/pulls?q=is%3Apr+is%3Amerged+author%3AZiyanZhuang" target="_blank" rel="noopener">1 PR</a>
+            </div>
+        </div>
+        <p class="oss-desc">Benchmarking memory-augmented robotic generalist policies.</p>
+        <div class="paper-tldr"><strong>Contribution:</strong> Enabled dataset replay to continue gracefully after an episode reset error (<a href="https://github.com/RoboMME/robomme_benchmark/pull/39" target="_blank" rel="noopener">#39</a>).</div>
+    </div>
+
+    <div class="oss-item">
+        <div class="oss-header">
+            <h3><a href="https://github.com/splunk/token-meter" target="_blank" rel="noopener">splunk/token-meter</a></h3>
+            <div class="oss-meta">
+                <span class="oss-star">&#9733; 167</span>
+                <span class="oss-sep" aria-hidden="true">|</span>
+                <a class="oss-pr" href="https://github.com/splunk/token-meter/pulls?q=is%3Apr+is%3Amerged+author%3AZiyanZhuang" target="_blank" rel="noopener">1 PR</a>
+            </div>
+        </div>
+        <p class="oss-desc">Open-source, local-first AI coding agent usage and cost dashboard across Claude Code, Codex, Cursor, and more.</p>
+        <div class="paper-tldr"><strong>Contribution:</strong> Fixed partial token evidence handling in session comparison reports (<a href="https://github.com/splunk/token-meter/pull/181" target="_blank" rel="noopener">#181</a>).</div>
+    </div>
+
+    <div class="oss-item">
+        <div class="oss-header">
+            <h3><a href="https://github.com/the-omics-os/lobster" target="_blank" rel="noopener">the-omics-os/lobster</a></h3>
+            <div class="oss-meta">
+                <span class="oss-star">&#9733; 164</span>
+                <span class="oss-sep" aria-hidden="true">|</span>
+                <a class="oss-pr" href="https://github.com/the-omics-os/lobster/pulls?q=is%3Apr+is%3Amerged+author%3AZiyanZhuang" target="_blank" rel="noopener">1 PR</a>
+            </div>
+        </div>
+        <p class="oss-desc">The self-evolving agentic framework for bioinformatics and single-cell/multi-omics analysis.</p>
+        <div class="paper-tldr"><strong>Contribution:</strong> Fixed H5AD modality dimension reporting when the primary <code>X</code> matrix is absent (<a href="https://github.com/the-omics-os/lobster/pull/82" target="_blank" rel="noopener">#82</a>).</div>
+    </div>
+
+    <div class="oss-item">
+        <div class="oss-header">
+            <h3><a href="https://github.com/Hebbian-Robotics/rua" target="_blank" rel="noopener">Hebbian-Robotics/rua</a></h3>
+            <div class="oss-meta">
+                <span class="oss-star">&#9733; 151</span>
+                <span class="oss-sep" aria-hidden="true">|</span>
+                <a class="oss-pr" href="https://github.com/Hebbian-Robotics/rua/pulls?q=is%3Apr+is%3Amerged+author%3AZiyanZhuang" target="_blank" rel="noopener">4 PRs</a>
+            </div>
+        </div>
+        <p class="oss-desc">Hebbian Robot-Use Agents (RUA) runtime, recording tools, and trajectory viewer.</p>
+        <div class="paper-tldr"><strong>Contribution:</strong> Preserved recorded model events across recording loads and server event limits, and fixed viewer rendering for single-frame segments and incomplete recording outcomes (<a href="https://github.com/Hebbian-Robotics/rua/pull/349" target="_blank" rel="noopener">#349</a>, <a href="https://github.com/Hebbian-Robotics/rua/pull/352" target="_blank" rel="noopener">#352</a>, <a href="https://github.com/Hebbian-Robotics/rua/pull/354" target="_blank" rel="noopener">#354</a>, <a href="https://github.com/Hebbian-Robotics/rua/pull/357" target="_blank" rel="noopener">#357</a>).</div>
+    </div>
+
+    <div class="oss-item">
+        <div class="oss-header">
+            <h3><a href="https://github.com/hidai25/eval-view" target="_blank" rel="noopener">hidai25/eval-view</a></h3>
+            <div class="oss-meta">
+                <span class="oss-star">&#9733; 144</span>
+                <span class="oss-sep" aria-hidden="true">|</span>
+                <a class="oss-pr" href="https://github.com/hidai25/eval-view/pulls?q=is%3Apr+is%3Amerged+author%3AZiyanZhuang" target="_blank" rel="noopener">1 PR</a>
+            </div>
+        </div>
+        <p class="oss-desc">Regression testing for AI agents: snapshot behavior, diff tool calls, and catch regressions in CI.</p>
+        <div class="paper-tldr"><strong>Contribution:</strong> Fixed evaluation statistics to honor user-configured confidence intervals (<a href="https://github.com/hidai25/eval-view/pull/285" target="_blank" rel="noopener">#285</a>).</div>
+    </div>
+
+    <div class="oss-item">
+        <div class="oss-header">
+            <h3><a href="https://github.com/Siddhant-K-code/agent-trace" target="_blank" rel="noopener">Siddhant-K-code/agent-trace</a></h3>
+            <div class="oss-meta">
+                <span class="oss-star">&#9733; 136</span>
+                <span class="oss-sep" aria-hidden="true">|</span>
+                <a class="oss-pr" href="https://github.com/Siddhant-K-code/agent-trace/pulls?q=is%3Apr+is%3Amerged+author%3AZiyanZhuang" target="_blank" rel="noopener">1 PR</a>
+            </div>
+        </div>
+        <p class="oss-desc">Local, no-LLM session auditing tool to verify what an AI coding agent proved before merging a pull request.</p>
+        <div class="paper-tldr"><strong>Contribution:</strong> Retained repeated scorers accurately in evaluation comparison reports (<a href="https://github.com/Siddhant-K-code/agent-trace/pull/733" target="_blank" rel="noopener">#733</a>).</div>
+    </div>
+
+    <div class="oss-item">
+        <div class="oss-header">
+            <h3><a href="https://github.com/GoogleCloudPlatform/evalbench" target="_blank" rel="noopener">GoogleCloudPlatform/evalbench</a></h3>
+            <div class="oss-meta">
+                <span class="oss-star">&#9733; 110</span>
+                <span class="oss-sep" aria-hidden="true">|</span>
+                <a class="oss-pr" href="https://github.com/GoogleCloudPlatform/evalbench/pulls?q=is%3Apr+is%3Amerged+author%3AZiyanZhuang" target="_blank" rel="noopener">2 PRs</a>
+            </div>
+        </div>
+        <p class="oss-desc">Google Cloud's flexible framework for measuring the quality of generative AI workflows on database-specific tasks.</p>
+        <div class="paper-tldr"><strong>Contribution:</strong> Fixed duplicate SQL row handling in <code>RecallMatcher</code> and synchronized evaluator dispatch thread counts in tests (<a href="https://github.com/GoogleCloudPlatform/evalbench/pull/768" target="_blank" rel="noopener">#768</a>, <a href="https://github.com/GoogleCloudPlatform/evalbench/pull/780" target="_blank" rel="noopener">#780</a>).</div>
+    </div>
+
+    <div class="oss-item">
+        <div class="oss-header">
+            <h3><a href="https://github.com/JingbiaoMei/Tokdash" target="_blank" rel="noopener">JingbiaoMei/Tokdash</a></h3>
+            <div class="oss-meta">
+                <span class="oss-star">&#9733; 94</span>
+                <span class="oss-sep" aria-hidden="true">|</span>
+                <a class="oss-pr" href="https://github.com/JingbiaoMei/Tokdash/pulls?q=is%3Apr+is%3Amerged+author%3AZiyanZhuang" target="_blank" rel="noopener">1 PR</a>
+            </div>
+        </div>
+        <p class="oss-desc">Agent Dashboard for session visualization, token analytics, cost tracking, and quota usage across providers.</p>
+        <div class="paper-tldr"><strong>Contribution:</strong> Fixed the final-day boundary calculation in named Insights periods (<a href="https://github.com/JingbiaoMei/Tokdash/pull/313" target="_blank" rel="noopener">#313</a>).</div>
+    </div>
+
+    <div class="oss-item">
+        <div class="oss-header">
+            <h3><a href="https://github.com/seqeralabs/nf-metro" target="_blank" rel="noopener">seqeralabs/nf-metro</a></h3>
+            <div class="oss-meta">
+                <span class="oss-star">&#9733; 82</span>
+                <span class="oss-sep" aria-hidden="true">|</span>
+                <a class="oss-pr" href="https://github.com/seqeralabs/nf-metro/pulls?q=is%3Apr+is%3Amerged+author%3AZiyanZhuang" target="_blank" rel="noopener">1 PR</a>
+            </div>
+        </div>
+        <p class="oss-desc">Metro-map-style SVG diagram generator from Mermaid definitions for visualizing bioinformatics pipeline workflows.</p>
+        <div class="paper-tldr"><strong>Contribution:</strong> Fixed layout rendering to honor rail section badge overrides (<a href="https://github.com/seqeralabs/nf-metro/pull/2289" target="_blank" rel="noopener">#2289</a>).</div>
+    </div>
+
+    <div class="oss-item">
+        <div class="oss-header">
+            <h3><a href="https://github.com/UKGovernmentBEIS/hibayes" target="_blank" rel="noopener">UKGovernmentBEIS/hibayes</a></h3>
+            <div class="oss-meta">
+                <span class="oss-star">&#9733; 64</span>
+                <span class="oss-sep" aria-hidden="true">|</span>
+                <a class="oss-pr" href="https://github.com/UKGovernmentBEIS/hibayes/pulls?q=is%3Apr+is%3Amerged+author%3AZiyanZhuang" target="_blank" rel="noopener">1 PR</a>
+            </div>
+        </div>
+        <p class="oss-desc">Hierarchical Bayesian modeling package for analyzing AI evaluation statistics from Inspect logs.</p>
+        <div class="paper-tldr"><strong>Contribution:</strong> Added processing checks to reject ambiguous composite item IDs (<a href="https://github.com/UKGovernmentBEIS/hibayes/pull/122" target="_blank" rel="noopener">#122</a>).</div>
+    </div>
+
+    <div class="oss-item">
+        <div class="oss-header">
+            <h3><a href="https://github.com/hushuguo/Awesome-RUA" target="_blank" rel="noopener">hushuguo/Awesome-RUA</a></h3>
+            <div class="oss-meta">
+                <span class="oss-star">&#9733; 12</span>
+                <span class="oss-sep" aria-hidden="true">|</span>
+                <a class="oss-pr" href="https://github.com/hushuguo/Awesome-RUA/pulls?q=is%3Apr+is%3Amerged+author%3AZiyanZhuang" target="_blank" rel="noopener">1 PR</a>
+            </div>
+        </div>
+        <p class="oss-desc">A curated list of papers, blogs, benchmarks, and open-source projects on robot-use agents (RUAs).</p>
+        <div class="paper-tldr"><strong>Contribution:</strong> Extended paper deduplication to recognize arXiv HTML links (<a href="https://github.com/hushuguo/Awesome-RUA/pull/2" target="_blank" rel="noopener">#2</a>).</div>
+    </div>
+
+    <div class="oss-item">
+        <div class="oss-header">
+            <h3><a href="https://github.com/Hebbian-Robotics/mcap-tools" target="_blank" rel="noopener">Hebbian-Robotics/mcap-tools</a></h3>
+            <div class="oss-meta">
+                <span class="oss-star">&#9733; 5</span>
+                <span class="oss-sep" aria-hidden="true">|</span>
+                <a class="oss-pr" href="https://github.com/Hebbian-Robotics/mcap-tools/pulls?q=is%3Apr+is%3Amerged+author%3AZiyanZhuang" target="_blank" rel="noopener">1 PR</a>
+            </div>
+        </div>
+        <p class="oss-desc">Rust and Python tools for standard MCAP files: grouped writing, ROS 2 and Foxglove encoding, and video export.</p>
+        <div class="paper-tldr"><strong>Contribution:</strong> Added buffering at crossed loading clips during continuous playback (<a href="https://github.com/Hebbian-Robotics/mcap-tools/pull/17" target="_blank" rel="noopener">#17</a>).</div>
+    </div>
+
+    <hr>
+
     <footer class="site-footer">
         &copy; 2026 Ziyan Zhuang.
     </footer>
@@ -730,7 +1041,7 @@
 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
-        const sectionIds = ['top', 'news', 'publications', 'projects', 'practice'];
+        const sectionIds = ['top', 'news', 'publications', 'projects', 'practice', 'open-source'];
         const sections = sectionIds.map(function(id) { return document.getElementById(id); });
         const navLinks = document.querySelectorAll('.side-nav a');
 
